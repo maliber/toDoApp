@@ -1,0 +1,19 @@
+.task-add-button {
+    border: 2px solid green;
+    background: white;
+    color: green;
+    font-weight: bold;
+}
+
+.task-remove-button {
+    border: 2px solid red;
+    background: white;
+    color: red;
+    font-weight: bold;
+}
+
+.task-completed{
+   color: gray; 
+   text-decoration: line-through;
+   
+}
